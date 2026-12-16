@@ -41,7 +41,7 @@ Expected graduation: 2027
 - **Web:** React, Next.js, HTML/CSS
 - **Infrastructure:** Git, Linux, Docker, Vercel, Supabase
 
-- ## Research Interests
+## Research Interests
 
 - Causal inference and structure learning
 - Retrieval-augmented generation
