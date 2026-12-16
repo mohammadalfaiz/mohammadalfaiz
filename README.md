@@ -2,7 +2,7 @@
 
 **Computer Science @ University of Illinois Chicago · Class of 2027**
 
-I am a computer science undergraduate specializing in software engineering, with research interests in causal discovery, machine learning and applied AI systems.
+I am a computer science undergraduate with a concentration in software engineering, with research interests in causal discovery, machine learning and applied AI systems.
 
 ## Research
 
